@@ -66,6 +66,7 @@ To run the demo page: `npm install && npm run build`, then serve `site/dist`. To
 - **This is the public copy.** An internal one could be newer.
 - **"Something new" means the wording changed,** ignoring punctuation and contact details. A fixed typo still counts.
 - **When you edit a policy in SharePoint,** you tick whether it says something new. It doesn't work that out for you yet.
+- **The Teams tab** is built into the package, but so far I've only run it on SharePoint.
 - I tested sign-offs with one account, because that's how many I have.
 
 </details>
