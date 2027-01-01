@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "overdue-policy-library",
+    "environment": "spo",
+    "packageManager": "npm",
+    "skipFeatureDeployment": true,
+    "useGulp": false,
+    "componentType": "webpart",
+    "template": "none",
+    "componentName": "PolicyShelf",
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.23.5",
+    "sdksVersions": {},
+    "version": "1.24.2",
+    "libraryName": "overdue-policy-library",
+    "libraryId": "27429be5-18f1-49fe-86b4-0ce354e3a096",
+    "solutionShortDescription": "Policies on a shelf"
+  }
+}

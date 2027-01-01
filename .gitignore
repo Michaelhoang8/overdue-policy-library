@@ -1,0 +1,16 @@
+node_modules/
+.test/
+site/dist/
+data/policies.json
+deploy/seed.js
+__pycache__/
+spfx/lib/
+spfx/lib-commonjs/
+spfx/lib-dts/
+spfx/dist/
+spfx/release/
+spfx/temp/
+spfx/sharepoint/
+spfx/src/shelf/css.ts
+spfx/src/**/*.scss.ts
+spfx/.heft/

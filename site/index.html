@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Overdue Policy Library</title>
+<meta name="description" content="152 real security policies on a shelf. The faded ones haven't really changed in years, whatever the date on the file says."><meta name="darkreader-lock"><meta name="theme-color" content="#1a1f3d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231a1f3d'/%3E%3Cpath d='M7 6h5v19H7z' fill='%23e4572e'/%3E%3Cpath d='M13 9h6v16h-6z' fill='%237e849e'/%3E%3Cpath d='M20 5h5v20h-5z' fill='%23f2b134'/%3E%3Cpath d='M4 26h24' stroke='%23eef0fb' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <div id="shelf"></div>
+  <section class="say light" aria-labelledby="d-h"><h2 id="d-h">The day everything got “updated”</h2>
+    <p>Each bar is one day of edits. Red edits changed what a policy says. Grey ones only touched the “contact us” box, so nobody needed to read anything again. But every one of them reset the date on the file.</p>
+    <div id="days"></div><p class="legend"><span><i style="background:#d8472a"></i>Changed the words</span><span><i style="background:#8b98bd"></i>Contact box only</span></p>
+    <p><b id="gap"></b> policies look at least a year fresher than they really are.</p></section>
+  <section class="say" aria-labelledby="s-h"><h2 id="s-h">The working version lives in SharePoint and Teams</h2>
+    <p>There, every policy is a Word file with its real version history, and “I've read this” goes on the record. When a policy changes, you're asked to read only the new words, not all of it again. An edit to the contact box doesn't bother anyone.</p>
+    <figure><img src="shots/shelf-sharepoint.jpg" width="1568" height="769" alt="The bookshelf on a SharePoint site, reading 152 live Word files" loading="lazy"><figcaption>The home page of the SharePoint site. Every book is a live Word file.</figcaption></figure>
+    <figure><img src="shots/what-changed.jpg" width="1568" height="769" alt="A policy opened in SharePoint showing only what changed since the reader last signed it, with removed text struck out" loading="lazy"><figcaption>Coming back to a policy you've read before: 1,163 words to read instead of 1,870.</figcaption></figure><p><a href="https://github.com/Michaelhoang8/overdue-policy-library">See the code and how to install it</a></p></section>
+</main>
+<footer class="say"><p><b>What this can't tell you.</b> “Hasn't changed” isn't the same as “nobody checked”. Someone may have read a policy and decided it was still fine. Only three of them say “annual review” in writing, so a year is a yardstick here, not a rule they broke. And this is the public copy; an internal one may be newer.</p>
+<p>The policies are real. They're published by the UK Ministry of Justice under the <a href="https://github.com/ministryofjustice/security-guidance/blob/main/LICENCE">MIT licence</a> (Crown copyright), with every revision since 2020, in <a href="https://github.com/ministryofjustice/security-guidance">their own repository</a>. This project isn't connected to or endorsed by them. Don't use it as official guidance.</p></footer>
+<script src="main.js"></script>
+</body></html>

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "Overdue Policy Library",
+    "id": "27429be5-18f1-49fe-86b4-0ce354e3a096",
+    "version": "1.0.1.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "developer": {
+      "name": "Michael Hoang",
+      "websiteUrl": "https://github.com/Michaelhoang8/overdue-policy-library",
+      "privacyUrl": "https://github.com/Michaelhoang8/overdue-policy-library",
+      "termsOfUseUrl": "https://github.com/Michaelhoang8/overdue-policy-library",
+      "mpnId": "Undefined-1.24.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "Policies on a shelf, faded by how long since they really changed."
+      },
+      "longDescription": {
+        "default": "Shows a SharePoint policy library as a bookshelf, compares any two versions, and records who has read what."
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "Policy shelf",
+        "description": "The policy shelf web part and Teams tab.",
+        "id": "a036d6e0-0449-46b4-94fd-a46b9dfa91e7",
+        "version": "1.0.1.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/overdue-policy-library.sppkg"
+  }
+}
