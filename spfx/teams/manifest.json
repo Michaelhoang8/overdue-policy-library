@@ -1,0 +1,43 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.23/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.23",
+  "id": "effc370a-d3df-4306-a4b6-49a21d373a9d",
+  "version": "1.0.2",
+  "developer": {
+    "name": "Michael Hoang",
+    "websiteUrl": "https://github.com/Michaelhoang8/overdue-policy-library",
+    "privacyUrl": "https://github.com/Michaelhoang8/overdue-policy-library",
+    "termsOfUseUrl": "https://github.com/Michaelhoang8/overdue-policy-library"
+  },
+  "name": {
+    "short": "Policy shelf",
+    "full": "The Overdue Policy Library"
+  },
+  "description": {
+    "short": "See which policies really changed, and sign the ones you've read.",
+    "full": "Your SharePoint policy library as a bookshelf. Policies fade the longer it's been since their words changed. Open one to see only what's new since you last read it, then sign it off."
+  },
+  "icons": {
+    "outline": "effc370a-d3df-4306-a4b6-49a21d373a9d_outline.png",
+    "color": "effc370a-d3df-4306-a4b6-49a21d373a9d_color.png"
+  },
+  "accentColor": "#1a1f3d",
+  "configurableTabs": [
+    {
+      "configurationUrl": "https://{teamSiteDomain}{teamSitePath}/_layouts/15/TeamsLogon.aspx?SPFX=true&dest={teamSitePath}/_layouts/15/teamshostedapp.aspx%3FopenPropertyPane=true%26teams%26componentId=effc370a-d3df-4306-a4b6-49a21d373a9d%26forceLocale={locale}",
+      "canUpdateConfiguration": true,
+      "scopes": [
+        "team"
+      ]
+    }
+  ],
+  "validDomains": [
+    "*.login.microsoftonline.com",
+    "*.sharepoint.com",
+    "resourceseng.blob.core.windows.net"
+  ],
+  "webApplicationInfo": {
+    "id": "00000003-0000-0ff1-ce00-000000000000",
+    "resource": "https://{teamSiteDomain}"
+  }
+}

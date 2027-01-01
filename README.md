@@ -32,12 +32,16 @@ Every book is a live Word file with its real version history, dates included. Th
 
 ![A policy showing only what changed since you last read it](docs/shots/what-changed.jpg)
 
+It's pinned in Teams too, so nobody has to go looking for it.
+
+![The same bookshelf as a tab in a Teams channel](docs/shots/teams-tab.jpg)
+
 <details>
 <summary><b>How it's built</b></summary>
 
 | Piece | What it does | Where |
 |---|---|---|
-| SharePoint web part (SPFx 1.24, TypeScript) | The shelf on a page, and a Teams tab from the same package | [`spfx/src/webparts`](spfx/src/webparts/policyShelf) |
+| SharePoint web part (SPFx 1.24, TypeScript) | The shelf, as a full page on a SharePoint site | [`spfx/src/webparts`](spfx/src/webparts/policyShelf) |
 | The bookshelf | Drawing, comparing and signing. Shared by SharePoint and the demo page | [`spfx/src/shelf`](spfx/src/shelf) |
 | Word reader and writer | Makes each policy a proper `.docx`, and reads any old version back to compare it | [`docx.ts`](spfx/src/shelf/docx.ts) |
 | Document library | 152 files, 1,121 versions, 9 columns, views for "by shelf" and "past its yearly review" | [`deploy/seed.ts`](deploy/seed.ts) |
@@ -53,7 +57,7 @@ The web part loads nothing from outside SharePoint and asks for no extra permiss
 
 1. Upload [`release/overdue-policy-library.sppkg`](release) to your app catalog and turn it on.
 2. `npm install && npm run seed`, open your site signed in, and load `deploy/seed.js` in the browser console. Then run `PolicySeed.build("https://you.sharepoint.com/sites/your-site", policies, console.log)`, where `policies` is the contents of `site/policies.json`. It makes the library and the sign-off list, loads every version, and can pick up where it left off.
-3. Add **Policy shelf** to a page. To get the Teams tab, pick **Add to Teams** in the app catalog.
+3. Add **Policy shelf** to a page. For Teams, add a **SharePoint** tab to a channel and pick that page.
 
 To run the demo page: `npm install && npm run build`, then serve `site/dist`. To rebuild the data, follow the top of `data/history.py`.
 
@@ -66,7 +70,7 @@ To run the demo page: `npm install && npm run build`, then serve `site/dist`. To
 - **This is the public copy.** An internal one could be newer.
 - **"Something new" means the wording changed,** ignoring punctuation and contact details. A fixed typo still counts.
 - **When you edit a policy in SharePoint,** you tick whether it says something new. It doesn't work that out for you yet.
-- **The Teams tab** is built into the package, but so far I've only run it on SharePoint.
+- **The Teams tab in the picture** is the SharePoint page pinned to a channel. The package also carries its own Teams app, but Teams hasn't accepted it from my brand-new account yet.
 - I tested sign-offs with one account, because that's how many I have.
 
 </details>

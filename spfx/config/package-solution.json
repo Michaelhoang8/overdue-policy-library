@@ -3,7 +3,7 @@
   "solution": {
     "name": "Overdue Policy Library",
     "id": "27429be5-18f1-49fe-86b4-0ce354e3a096",
-    "version": "1.0.1.0",
+    "version": "1.0.2.0",
     "includeClientSideAssets": true,
     "skipFeatureDeployment": true,
     "developer": {
@@ -29,7 +29,7 @@
         "title": "Policy shelf",
         "description": "The policy shelf web part and Teams tab.",
         "id": "a036d6e0-0449-46b4-94fd-a46b9dfa91e7",
-        "version": "1.0.1.0"
+        "version": "1.0.2.0"
       }
     ]
   },
